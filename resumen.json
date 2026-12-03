@@ -1,0 +1,110 @@
+{
+  "generado": "2026-12-03T14:39:05+00:00",
+  "periodo_dias": 7,
+  "desde": "2026-11-26T14:39:05+00:00",
+  "sitios": [
+    {
+      "nombre": "MisFinanzas API (Azure)",
+      "plataforma": "Azure",
+      "url": "https://PON-AQUI-TU-APP.azurewebsites.net/",
+      "activo": false,
+      "nota": "Pon la URL de tu App Service y cambia activo a true."
+    },
+    {
+      "nombre": "MisFinanzas API (Render)",
+      "plataforma": "Render",
+      "url": "https://misfinanzas-backend-gqka.onrender.com/",
+      "activo": false,
+      "nota": "Se cae al arrancar (error 28P01 de Postgres). El front ya usa la API de Azure."
+    },
+    {
+      "nombre": "MisFinanzas Front",
+      "plataforma": "Vercel",
+      "url": "https://mis-finanzas-mh3c.vercel.app/",
+      "activo": true,
+      "estado_actual": "arriba",
+      "ultimo_codigo": 200,
+      "ultima_revision": "2026-12-03T14:39:05+00:00",
+      "revisiones": 1,
+      "disponibilidad_pct": 100.0,
+      "respuesta_prom_ms": 169,
+      "respuesta_max_ms": 169,
+      "respuestas_lentas": 0,
+      "caidas": []
+    },
+    {
+      "nombre": "AdParfum Front",
+      "plataforma": "Vercel",
+      "url": "https://ad-parfum.vercel.app/",
+      "activo": true,
+      "estado_actual": "arriba",
+      "ultimo_codigo": 200,
+      "ultima_revision": "2026-12-03T14:39:05+00:00",
+      "revisiones": 1,
+      "disponibilidad_pct": 100.0,
+      "respuesta_prom_ms": 1033,
+      "respuesta_max_ms": 1033,
+      "respuestas_lentas": 0,
+      "caidas": []
+    },
+    {
+      "nombre": "Portafolio",
+      "plataforma": "Vercel",
+      "url": "https://portafolio-ot67.vercel.app/",
+      "activo": true,
+      "estado_actual": "arriba",
+      "ultimo_codigo": 200,
+      "ultima_revision": "2026-12-03T14:39:05+00:00",
+      "revisiones": 1,
+      "disponibilidad_pct": 100.0,
+      "respuesta_prom_ms": 225,
+      "respuesta_max_ms": 225,
+      "respuestas_lentas": 0,
+      "caidas": []
+    },
+    {
+      "nombre": "TitoRegistry Front",
+      "plataforma": "Vercel",
+      "url": "https://tito-registry-hub.vercel.app/",
+      "activo": true,
+      "estado_actual": "arriba",
+      "ultimo_codigo": 200,
+      "ultima_revision": "2026-12-03T14:39:05+00:00",
+      "revisiones": 1,
+      "disponibilidad_pct": 100.0,
+      "respuesta_prom_ms": 184,
+      "respuesta_max_ms": 184,
+      "respuestas_lentas": 0,
+      "caidas": []
+    },
+    {
+      "nombre": "SIV Front",
+      "plataforma": "Vercel",
+      "url": "https://siv-fronted.vercel.app/",
+      "activo": true,
+      "estado_actual": "arriba",
+      "ultimo_codigo": 200,
+      "ultima_revision": "2026-12-03T14:39:05+00:00",
+      "revisiones": 1,
+      "disponibilidad_pct": 100.0,
+      "respuesta_prom_ms": 162,
+      "respuesta_max_ms": 162,
+      "respuestas_lentas": 0,
+      "caidas": []
+    },
+    {
+      "nombre": "AdParfum API",
+      "plataforma": "Render",
+      "url": "https://adparfum-api.onrender.com/health",
+      "activo": false,
+      "nota": "Suspendido en Render. Cambia activo a true cuando lo reactives."
+    },
+    {
+      "nombre": "TitoRegistry API",
+      "plataforma": "Render",
+      "url": "https://titoregistry-api.onrender.com/api/status",
+      "activo": false,
+      "nota": "Suspendido en Render. Cambia activo a true cuando lo reactives."
+    }
+  ]
+}
