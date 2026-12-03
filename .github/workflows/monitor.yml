@@ -1,0 +1,43 @@
+name: Monitor de disponibilidad
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # cada 15 min (GitHub puede atrasarlo unos minutos)
+  workflow_dispatch:          # botón "Run workflow" para probarlo a mano
+
+permissions:
+  contents: write             # para guardar los resultados en la rama "datos"
+
+concurrency:
+  group: monitor              # nunca dos ejecuciones a la vez
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Descargar el repo
+        uses: actions/checkout@v4
+
+      - name: Abrir la rama de datos
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin datos > /dev/null; then
+            git fetch --depth=1 origin datos
+            git worktree add -B datos store FETCH_HEAD
+          else
+            # Primera ejecución: se crea la rama vacía
+            git worktree add --orphan -b datos store
+          fi
+
+      - name: Revisar los sitios
+        run: python3 monitor/monitor.py --config monitor/sitios.json --out store
+
+      - name: Guardar resultados
+        working-directory: store
+        run: |
+          git add -A
+          git commit -q -m "Revisión $(date -u +'%Y-%m-%d %H:%M UTC')" || exit 0
+          git push -q origin datos

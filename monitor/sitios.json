@@ -1,0 +1,60 @@
+[
+  {
+    "nombre": "MisFinanzas API (Azure)",
+    "url": "https://PON-AQUI-TU-APP.azurewebsites.net/",
+    "plataforma": "Azure",
+    "activo": false,
+    "nota": "Pon la URL de tu App Service y cambia activo a true."
+  },
+  {
+    "nombre": "MisFinanzas API (Render)",
+    "url": "https://misfinanzas-backend-gqka.onrender.com/",
+    "plataforma": "Render",
+    "activo": false,
+    "nota": "Se cae al arrancar (error 28P01 de Postgres). El front ya usa la API de Azure."
+  },
+  {
+    "nombre": "MisFinanzas Front",
+    "url": "https://mis-finanzas-mh3c.vercel.app/",
+    "plataforma": "Vercel",
+    "activo": true
+  },
+  {
+    "nombre": "AdParfum Front",
+    "url": "https://ad-parfum.vercel.app/",
+    "plataforma": "Vercel",
+    "activo": true
+  },
+  {
+    "nombre": "Portafolio",
+    "url": "https://portafolio-ot67.vercel.app/",
+    "plataforma": "Vercel",
+    "activo": true
+  },
+  {
+    "nombre": "TitoRegistry Front",
+    "url": "https://tito-registry-hub.vercel.app/",
+    "plataforma": "Vercel",
+    "activo": true
+  },
+  {
+    "nombre": "SIV Front",
+    "url": "https://siv-fronted.vercel.app/",
+    "plataforma": "Vercel",
+    "activo": true
+  },
+  {
+    "nombre": "AdParfum API",
+    "url": "https://adparfum-api.onrender.com/health",
+    "plataforma": "Render",
+    "activo": false,
+    "nota": "Suspendido en Render. Cambia activo a true cuando lo reactives."
+  },
+  {
+    "nombre": "TitoRegistry API",
+    "url": "https://titoregistry-api.onrender.com/api/status",
+    "plataforma": "Render",
+    "activo": false,
+    "nota": "Suspendido en Render. Cambia activo a true cuando lo reactives."
+  }
+]
