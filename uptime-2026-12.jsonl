@@ -443,3 +443,8 @@
 {"ts": "2026-12-31T06:28:02+00:00", "nombre": "Portafolio", "arriba": true, "codigo": 200, "ms": 121, "motivo": null}
 {"ts": "2026-12-31T06:28:02+00:00", "nombre": "TitoRegistry Front", "arriba": true, "codigo": 200, "ms": 174, "motivo": null}
 {"ts": "2026-12-31T06:28:02+00:00", "nombre": "SIV Front", "arriba": true, "codigo": 200, "ms": 222, "motivo": null}
+{"ts": "2026-12-31T14:50:58+00:00", "nombre": "MisFinanzas Front", "arriba": true, "codigo": 200, "ms": 165, "motivo": null}
+{"ts": "2026-12-31T14:50:58+00:00", "nombre": "AdParfum Front", "arriba": true, "codigo": 404, "ms": 154, "motivo": null}
+{"ts": "2026-12-31T14:50:58+00:00", "nombre": "Portafolio", "arriba": true, "codigo": 200, "ms": 155, "motivo": null}
+{"ts": "2026-12-31T14:50:58+00:00", "nombre": "TitoRegistry Front", "arriba": true, "codigo": 200, "ms": 166, "motivo": null}
+{"ts": "2026-12-31T14:50:58+00:00", "nombre": "SIV Front", "arriba": true, "codigo": 200, "ms": 235, "motivo": null}
